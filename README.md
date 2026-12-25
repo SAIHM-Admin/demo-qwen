@@ -2,14 +2,14 @@
 
 **Qwen + a memory you own. One client-side-encrypted store. Erasure you can prove.**
 
-> ⭐ **[Star SAIHM on GitHub](https://github.com/SAIHM-Admin/saihm-mcp)** and share it — help every agent get portable, provable memory. [Share on X](https://x.com/intent/tweet?text=Qwen%20with%20a%20memory%20you%20own%20-%20portable%2C%20encrypted%2C%20provably%20erasable%20-%20via%20SAIHM.&url=https%3A%2F%2Fgithub.com%2Fcitw2%2Fdemo-qwen).
+> ⭐ **[Star SAIHM on GitHub](https://github.com/SAIHM-Admin/saihm-mcp)** and share it — help every agent get portable, provable memory. [Share on X](https://x.com/intent/tweet?text=Qwen%20with%20a%20memory%20you%20own%20-%20portable%2C%20encrypted%2C%20provably%20erasable%20-%20via%20SAIHM.&url=https%3A%2F%2Fgithub.com%2FSAIHM-Admin%2Fdemo-qwen).
 
-A tiny, runnable demo of [SAIHM](https://saihm.coti.global) wired to **Qwen**: it stores three personal facts, grounds Qwen in them, then **forgets** one fact and shows Qwen can no longer use it — provable erasure (GDPR Art. 17). The very same memory is portable to any other model.
+A tiny, runnable demo of [SAIHM](https://saihm.net) wired to **Qwen**: it stores three personal facts, grounds Qwen in them, then **forgets** one fact and shows Qwen can no longer use it — provable erasure (GDPR Art. 17). The very same memory is portable to any other model.
 
 It runs **fully offline with zero signup** against a local *blind* endpoint (included, ~130 lines), or against the real hosted SAIHM service with one environment variable.
 
 ```
-git clone https://github.com/citw2/demo-qwen
+git clone https://github.com/SAIHM-Admin/demo-qwen
 cd demo-qwen
 npm install
 node demo.mjs
@@ -38,11 +38,11 @@ A per-vendor “memory” feature keeps your context inside one vendor’s accou
 
 The local sandbox is a throwaway stand-in so you can try the protocol offline — it is **not** the SAIHM service and stores nothing beyond the current process. To run the same demo against the real, hosted, blind endpoint:
 
-1. **Start free — no card.** Run `npx -y @saihm/mcp-server-pro free-join` once to activate a **free tier** (a one-time, lifetime allowance) on an identity you hold. For production, **[Join SAIHM](https://saihm.coti.global/join)** for a paid Pro membership and onboard to obtain a JWT.
+1. **Start free — no card.** Run `npx -y @saihm/mcp-server-pro free-join` once to activate a **free tier** (a one-time, lifetime allowance) on an identity you hold. For production, **[Join SAIHM](https://saihm.net/join)** for a paid Pro membership and onboard to obtain a JWT.
 2. Point the demo at the live endpoint:
 
    ```
-   export SAIHM_ENDPOINT_URL=https://saihm.coti.global/mcp
+   export SAIHM_ENDPOINT_URL=https://saihm.net/mcp
    export SAIHM_MASTER_SECRET_HEX=<at least 64 hex chars, generated and held only by you>
    export SAIHM_TIER=FREE                      # free tier (after the free-join above)
    # …or a paid Pro membership instead:
@@ -60,11 +60,11 @@ Your master secret never leaves your machine; the endpoint only ever receives ci
 
 ## Built on / see also
 
-- **[demo-cross-model-memory](https://github.com/citw2/demo-cross-model-memory)** — the same memory across Claude, DeepSeek, Qwen, Kimi, GLM, and GPT, side by side.
+- **[demo-cross-model-memory](https://github.com/SAIHM-Admin/demo-cross-model-memory)** — the same memory across Claude, DeepSeek, Qwen, Kimi, GLM, and GPT, side by side.
 - **[`@saihm/mcp-server-pro`](https://github.com/SAIHM-Admin/saihm-mcp-server-pro)** — the production sealing client this demo uses ([npm](https://www.npmjs.com/package/@saihm/mcp-server-pro)).
 - **[`@saihm/client-pro`](https://github.com/SAIHM-Admin/saihm-client-pro)** — the post-quantum client crypto library ([npm](https://www.npmjs.com/package/@saihm/client-pro)).
-- **Learn more:** [AI memory needs a standard](https://saihm.coti.global/blog/2026-05-18-ai-memory-needs-a-standard) · [What makes SAIHM different](https://saihm.coti.global/blog/2026-05-31-what-makes-saihm-different).
-- **Join the protocol:** [saihm.coti.global/join](https://saihm.coti.global/join).
+- **Learn more:** [AI memory needs a standard](https://saihm.net/blog/2026-05-18-ai-memory-needs-a-standard) · [What makes SAIHM different](https://saihm.net/blog/2026-05-31-what-makes-saihm-different).
+- **Join the protocol:** [saihm.net/join](https://saihm.net/join).
 
 ## License
 
